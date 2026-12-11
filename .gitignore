@@ -1,0 +1,11 @@
+# Exclude large sequencing, alignment, and raw posterior tree files (archive on NCBI SRA / Zenodo)
+*.fq.gz
+*.fastq.gz
+*.bam
+*.bai
+*.trees
+*.log
+*.state
+__pycache__/
+*.pyc
+.DS_Store

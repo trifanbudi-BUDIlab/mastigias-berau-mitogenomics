@@ -1,0 +1,13 @@
+Evolutionary_Node	Monophyletic_in_MCC	Posterior_Prob	Median_Age_Mya	HPD_95_Lower_Mya	HPD_95_Upper_Mya	Median_Age_kya
+Crown Discomedusae (Calibrated Root, 403.6 Mya)	Yes	1.0	402.1562	370.7925	430.1015	402156.23
+Crown Rhizostomeae (n = 27)	Yes	1.0	365.2136	307.4534	415.7841	365213.59
+Crown Semaeostomeae (n = 4)	Yes	1.0	375.4770	310.8414	419.3897	375477.03
+Crown Kolpophorae (Mastigias + Cephea + Cassiopea)	Yes	1.0	168.8608	115.2758	225.5471	168860.84
+Crown Mastigias (incl. M. papua OQ695499, n = 21)	Yes	1.0	22.3460	12.2257	37.7725	22346.04
+Berau Mastigias sp. + M. albipunctata Complex (n = 20)	Yes	1.0	5.7272	3.2783	8.6474	5727.15
+M. albipunctata + Mastigias sp. OR400204 (n = 4)	Yes	0.9998729513403634	3.9662	2.1429	6.4208	3966.17
+M. albipunctata Core (PP763744, OZ363923, OZ025288)	Yes	1.0	0.9413	0.4248	1.7046	941.30
+Berau Marine Lakes Crown Clade (DK + KB, n = 16)	Yes	1.0	1.6618	0.9668	2.7500	1661.80
+Berau excl. KB7 (DK + Core KB, n = 15)	Yes	0.772201753271503	1.4272	0.8029	2.2935	1427.23
+Kuku Lake Crown Clade (DK, n = 8)	Yes	1.0	0.3734	0.1246	0.7551	373.40
+Kakaban Lake Core Crown Clade (KB excl. KB7, n = 7)	Yes	1.0	0.7457	0.4029	1.1911	745.74
