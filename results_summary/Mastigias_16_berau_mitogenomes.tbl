@@ -1121,10 +1121,6 @@
 >Feature KB5
 <454	>1	gene
 			gene	orf314
-<454	>1	CDS
-			product	putative terminal ORF314
-			codon_start	1
-			transl_table	4
 <926	>456	gene
 			gene	dpo
 <926	>456	CDS
