@@ -2,7 +2,7 @@
 
 Reproducible analysis scripts, BEAST2 XML configuration, conda environment manifests, and final derived summary files supporting:
 
-> Bulan DE, Yadi, Nurfadilah, Budi T. *Exploration of genome skimming for mitogenome-based population level study and divergence time estimation in marine lake jellyfish (Mastigias sp.).*
+> Bulan DE, Yadi, Nurfadilah, Klangnurak W, Budi T. *Exploration of genome skimming for mitogenome-based population level study and divergence time estimation in marine lake jellyfish (Mastigias sp.).*
 
 ## Data Availability
 - **NCBI GenBank (15 single-assembler linear mitogenomes):** `QB518936–QB518950` (DKK4–DKK18, *n* = 8; DKB1–DKB15 excl. DKB7, *n* = 7).
